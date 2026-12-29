@@ -1,4 +1,3 @@
-`markdown
 # Previsão de solubilidade aquosa com machine learning
 
 Projeto em construção para prever a solubilidade aquosa de moléculas
